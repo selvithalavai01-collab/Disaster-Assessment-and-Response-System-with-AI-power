@@ -1,0 +1,6 @@
+{
+  "name": "RESQVERSE AI",
+  "description": "Agentic AI-powered disaster assessment, digital twin mapping, and emergency mission response platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
